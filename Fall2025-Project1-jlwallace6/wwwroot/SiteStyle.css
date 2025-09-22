@@ -1,0 +1,53 @@
+﻿body 
+{
+    background-color: yellow;
+}
+
+.textclass {
+    color: yellow;
+    -webkit-filter: invert(100%);
+    filter: invert(100%);
+    text-align: center;
+}
+
+.textcolor {
+    color: yellow;
+    -webkit-filter: invert(100%);
+    filter: invert(100%);
+}
+
+.centerclass {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+.list-container {
+    text-align: center; 
+}
+
+    .list-container ul {
+        display: inline-block; 
+        text-align: left; 
+        list-style-position: inside; 
+    }
+
+    #Title {
+    font-size: 56px;
+    text-align: center;
+}
+
+#CoverArt
+{
+    width:10%;
+    border-radius:50%;
+}
+
+#Rating
+{
+    font-size: 36px;
+}
+
+#Trailer{
+    width:25%;
+    height:25%;
+}
